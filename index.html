@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lentes inteligentes en 3D</title>
+
+  <!-- La herramienta de Google que nos da la etiqueta <model-viewer> -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.1.0/model-viewer.min.js"></script>
+
+  <style>
+    html, body { margin: 0; height: 100%; }
+    body { background: #d9dbde; font-family: system-ui, sans-serif; }
+    model-viewer { width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <!--
+    src              el modelo exportado desde Blender
+    alt              descripción para lectores de pantalla
+    camera-controls  rotar y acercar con el dedo o el mouse
+    touch-action     deja deslizar la página en vertical sin atrapar el dedo
+    ar               muestra el botón "ver en tu espacio" (solo en celular)
+    ar-modes         cómo abrir el AR, en orden de preferencia
+    shadow-intensity sombra bajo el producto
+    environment-image  luz de estudio neutra para los reflejos
+  -->
+  <model-viewer
+    src="lentes.glb"
+    alt="Lentes inteligentes color grafito"
+    camera-controls
+    touch-action="pan-y"
+    ar
+    ar-modes="webxr scene-viewer quick-look"
+    shadow-intensity="1"
+    environment-image="neutral">
+  </model-viewer>
+</body>
+</html>
