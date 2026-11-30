@@ -12,6 +12,20 @@
     html, body { margin: 0; height: 100%; }
     body { background: #d9dbde; font-family: system-ui, sans-serif; }
     model-viewer { width: 100%; height: 100%; }
+
+    /* Texto de ayuda: solo en pantallas táctiles (en la laptop no hay AR).
+       Va abajo a la izquierda para no tapar el botón de AR, que está a la derecha. */
+    .ayuda { display: none; }
+    @media (pointer: coarse) {
+      .ayuda {
+        display: block;
+        position: absolute; left: 16px; right: 80px; bottom: 16px;
+        margin: 0; padding: 10px 12px; border-radius: 10px;
+        background: rgba(255, 255, 255, 0.85); color: #222;
+        font-size: 13px; line-height: 1.35;
+        pointer-events: none; /* no bloquea el dedo al rotar */
+      }
+    }
   </style>
 </head>
 <body>
@@ -36,6 +50,7 @@
     shadow-intensity="1"
     environment-image="neutral"
     exposure="1.15">
+    <p class="ayuda">Para verlos en tu espacio: apunta a una mesa y mueve el celular despacio. Si caen al piso, arrástralos.</p>
   </model-viewer>
 </body>
 </html>
