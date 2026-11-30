@@ -25,16 +25,18 @@
     ar-modes         cómo abrir el AR, en orden de preferencia
     shadow-intensity sombra bajo el producto
     environment-image  luz de estudio neutra para los reflejos
+    exposure         brillo de la vista web (1 = normal). No afecta al AR
   -->
   <model-viewer
-    src="lentes.glb?v=7"
+    src="lentes.glb?v=8"
     alt="Lentes inteligentes color grafito"
     camera-controls
     touch-action="pan-y"
     ar
     ar-modes="webxr scene-viewer quick-look"
     shadow-intensity="1"
-    environment-image="neutral">
+    environment-image="neutral"
+    exposure="1.15">
   </model-viewer>
 </body>
 </html>
